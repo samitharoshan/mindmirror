@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<!-- ═══════════════════════════════════════
+  PRIMARY SEO — stress + mindfulness focus
+════════════════════════════════════════ -->
+<title>Stress Check Quiz & Mindfulness Hormone Guide — Mind Mirror</title>
+<meta name="description" content="Free stress check quiz + mindfulness hormone reference. Discover how stress and mindfulness affect serotonin, dopamine, cortisol and endorphins. 8-question quiz with live hormone tracking.">
+<meta name="keywords" content="stress check, stress quiz, mindfulness, mindfulness and hormones, stress relief, stress management, cortisol levels, serotonin mindfulness, dopamine stress, endorphins, mental wellness, anxiety check, stress assessment, hormone tracker, mood and hormones, mindfulness benefits, reduce cortisol naturally, stress hormones explained">
+<meta name="author" content="Mind Mirror Wellness">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="theme-color" content="#0d0f14">
+
+<link rel="canonical" href="https://mindmirror.health/stress-mindfulness">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Stress Check + Mindfulness Hormone Guide — Mind Mirror">
+<meta property="og:description" content="Take our free 8-question stress check and explore how mindfulness and stress affect your key hormones. Live hormone tracking, mood reference guide, and wellness tips.">
+<meta property="og:url" content="https://mindmirror.health/stress-mindfulness">
+<meta property="og:site_name" content="Mind Mirror">
+<meta property="og:image" content="https://mindmirror.health/og-mind-mirror.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Stress Check + Mindfulness Hormone Guide">
+<meta name="twitter:description" content="Discover how stress and mindfulness affect your hormones. Free quiz + complete reference guide.">
+<meta name="twitter:image" content="https://mindmirror.health/og-mind-mirror.jpg">
+
+<!-- Schema: WebApplication -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Mind Mirror — Stress & Mindfulness Hormone Tracker",
+  "description": "A free interactive tool combining a stress assessment quiz with a comprehensive mindfulness and hormone reference guide. Helps users understand how stress and mindfulness practices affect serotonin, dopamine, cortisol, and endorphin levels.",
+  "url": "https://mindmirror.health/stress-mindfulness",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "keywords": "stress check, mindfulness, hormone levels, cortisol, serotonin, mental wellness",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "creator": { "@type": "Organization", "name": "Mind Mirror Wellness", "url": "https://mindmirror.health" }
+}
+</script>
+
+<!-- Schema: FAQPage (stress + mindfulness) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does mindfulness reduce stress hormones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mindfulness meditation activates the parasympathetic nervous system, which signals the body to reduce cortisol and adrenaline production. Regular mindfulness practice has been shown to lower baseline cortisol levels and increase serotonin and endorphin production over time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What hormones are affected by chronic stress?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chronic stress elevates cortisol and adrenaline while suppressing serotonin, dopamine, oxytocin, and endorphins. This hormonal imbalance leads to symptoms like anxiety, poor sleep, low motivation, and reduced wellbeing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can mindfulness increase serotonin levels?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Research suggests that mindfulness meditation and breathing practices can increase serotonin production by reducing the stress response and promoting emotional regulation. Combined with sunlight exposure and exercise, mindfulness is one of the most accessible ways to support healthy serotonin levels."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take for mindfulness to reduce cortisol?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Even a single 10-minute mindfulness session can produce a measurable short-term reduction in cortisol. Consistent daily practice over 4–8 weeks is associated with meaningful long-term reductions in baseline cortisol levels according to multiple peer-reviewed studies."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a healthy cortisol level?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cortisol naturally fluctuates throughout the day, peaking in the morning and declining at night. Clinically, healthy morning serum cortisol is typically 10–20 mcg/dL. For wellness purposes, the goal is to avoid chronically elevated cortisol, which is associated with sleep disruption, weight gain, and mood disorders."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Preconnect -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════════════════════════════════
+   GLOBAL TOKENS
+═══════════════════════════════════════════ */
+:root {
+  /* Dark theme (quiz) */
+  --dk-bg:      #0d0f14;
+  --dk-surface: #13161e;
+  --dk-surf2:   #1a1f2e;
+  --dk-border:  #252a3a;
+  --dk-text:    #e8e4dc;
+  --dk-muted:   #6b7280;
+  --dk-accent:  #c8a97e;
+  --dk-base:    rgba(255,255,255,0.28);
+
+  /* Light theme (reference) */
+  --lt-bg:      #f7f4ef;
+  --lt-paper:   #fdfbf7;
+  --lt-ink:     #1c1a17;
+  --lt-ink2:    #4a4640;
+  --lt-ink3:    #9a948a;
+  --lt-rule:    #e8e2d9;
+  --lt-accent:  #b5603a;
+
+  /* Shared hormones */
+  --serotonin:  #f4a261;
+  --dopamine:   #c94f6d;
+  --cortisol:   #457b9d;
+  --oxytocin:   #3aab8c;
+  --endorphin:  #e9c46a;
+  --adrenaline: #7b4fb5;
+  --melatonin:  #5a6fb5;
+
+  --happy-glow: rgba(244,162,97,0.14);
+  --sad-glow:   rgba(69,123,157,0.14);
+}
+
+*,*::before,*::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+  background: var(--dk-bg);
+  color: var(--dk-text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Ambient dark glow */
+body::before {
+  content:''; position:fixed; inset:0;
+  background:
+    radial-gradient(ellipse 55% 40% at 10% 10%, rgba(200,169,126,0.06) 0%, transparent 60%),
+    radial-gradient(ellipse 45% 45% at 90% 90%, rgba(69,123,157,0.06) 0%, transparent 60%);
+  pointer-events:none; z-index:0;
+}
+
+/* Grain */
+body::after {
+  content:''; position:fixed; inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+  pointer-events:none; z-index:0;
+}
+
+/* ═══════════════════════════════════════════
+   SKIP LINK
+═══════════════════════════════════════════ */
+.skip-link {
+  position:absolute; left:-9999px; top:0;
+  background:var(--dk-accent); color:#0d0f14;
+  padding:8px 16px; border-radius:4px;
+  font-size:13px; font-weight:500; z-index:9999;
+}
+.skip-link:focus { left:16px; }
+
+/* ═══════════════════════════════════════════
+   SITE NAV / TAB BAR
+═══════════════════════════════════════════ */
+.site-nav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(13,15,20,0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--dk-border);
+}
+
+.nav-inner {
+  max-width: 1140px; margin: 0 auto;
+  padding: 0 24px;
+  display: flex; align-items: center;
+  justify-content: space-between; gap: 16px;
+}
+
+.nav-brand {
+  display: flex; align-items: center; gap: 10px;
+  padding: 14px 0;
+  text-decoration: none; flex-shrink: 0;
+}
+.nav-brand-icon { font-size: 1.3rem; }
+.nav-brand-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem; font-weight: 400;
+  color: var(--dk-text);
+}
+.nav-brand-name em { font-style:italic; color:var(--dk-accent); }
+
+.nav-tabs {
+  display: flex; gap: 4px;
+  background: var(--dk-surf2);
+  border: 1px solid var(--dk-border);
+  border-radius: 12px; padding: 4px;
+}
+
+.nav-tab {
+  padding: 8px 20px;
+  border: none; background: transparent;
+  border-radius: 9px; cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px; font-weight: 500;
+  color: var(--dk-muted);
+  transition: all 0.22s ease;
+  white-space: nowrap;
+  display: flex; align-items: center; gap: 7px;
+}
+.nav-tab .tab-icon { font-size: 1rem; }
+.nav-tab:hover { color: var(--dk-text); }
+.nav-tab.active {
+  background: var(--dk-surface);
+  color: var(--dk-accent);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.nav-tagline {
+  font-size: 12px; color: var(--dk-muted);
+  font-weight: 300; display: flex; align-items: center; gap: 6px;
+  flex-shrink: 0;
+}
+.nav-tagline span { color: var(--dk-accent); font-size: 0.9rem; }
+
+/* ═══════════════════════════════════════════
+   PANELS
+═══════════════════════════════════════════ */
+.panel { display: none; position: relative; z-index: 1; }
+.panel.active { display: block; }
+
+/* ═══════════════════════════════════════════
+   ★★★  PANEL A — STRESS QUIZ (dark)
+═══════════════════════════════════════════ */
+#panel-quiz {
+  min-height: 100vh;
+}
+
+.quiz-wrap {
+  max-width: 700px; margin: 0 auto;
+  padding: 52px 24px 100px;
+}
+
+/* Header */
+.quiz-header {
+  text-align: center; margin-bottom: 48px;
+  animation: fadeDown 0.8s ease both;
+}
+.quiz-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--dk-accent); margin-bottom: 14px; font-weight: 500;
+}
+.quiz-eyebrow::before,.quiz-eyebrow::after {
+  content:''; display:block; width:22px; height:1px;
+  background:var(--dk-accent); opacity:0.5;
+}
+.quiz-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 400; line-height: 1.1; color: var(--dk-text); margin-bottom: 14px;
+}
+.quiz-header h1 em { font-style:italic; color:var(--dk-accent); }
+.quiz-header p {
+  color: var(--dk-muted); font-size: 15px; font-weight: 300;
+  line-height: 1.75; max-width: 460px; margin: 0 auto;
+}
+
+/* Progress */
+.progress-wrap {
+  margin-bottom: 32px;
+  animation: fadeDown 0.8s 0.1s ease both;
+}
+.progress-header {
+  display:flex; justify-content:space-between; align-items:center;
+  font-size:12px; color:var(--dk-muted); margin-bottom:10px; letter-spacing:0.05em;
+}
+.progress-steps { display:flex; gap:4px; }
+.pdot {
+  width:6px; height:6px; border-radius:50%;
+  background:var(--dk-border); transition:background 0.4s, transform 0.3s;
+}
+.pdot.done   { background:var(--dk-accent); }
+.pdot.active { background:var(--dk-accent); transform:scale(1.45); }
+.progress-bar { height:3px; background:var(--dk-border); border-radius:99px; overflow:hidden; margin-top:8px; }
+.progress-fill {
+  height:100%; background:linear-gradient(90deg,var(--dk-accent),#e8c99a);
+  border-radius:99px; transition:width 0.6s cubic-bezier(0.4,0,0.2,1); width:0%;
+}
+
+/* Question card */
+.q-card {
+  background:var(--dk-surface); border:1px solid var(--dk-border);
+  border-radius:22px; padding:34px;
+  margin-bottom:22px; animation:fadeUp 0.45s ease both;
+  position:relative; overflow:hidden;
+}
+.q-card::before {
+  content:''; position:absolute; top:0; left:0; right:0; height:2px;
+  background:linear-gradient(90deg,transparent,var(--dk-accent),transparent);
+  opacity:0; transition:opacity 0.4s;
+}
+.q-card.answered::before { opacity:1; }
+.q-num {
+  font-size:11px; letter-spacing:0.25em; text-transform:uppercase;
+  color:var(--dk-accent); margin-bottom:12px; font-weight:500;
+}
+.q-txt {
+  font-family:'Playfair Display',serif;
+  font-size:1.15rem; line-height:1.55; color:var(--dk-text); margin-bottom:30px;
+}
+
+/* Scale */
+.scale-outer { padding-top:30px; margin-bottom:10px; position:relative; }
+.scale       { display:flex; gap:8px; }
+.sbtn {
+  flex:1; background:var(--dk-surf2); border:1px solid var(--dk-border);
+  border-radius:14px; padding:12px 6px; cursor:pointer;
+  transition:all 0.2s ease; text-align:center; color:var(--dk-muted);
+  font-family:'DM Sans',sans-serif; font-size:12px; line-height:1.3;
+  position:relative; outline:none;
+}
+.sbtn:focus-visible { outline:2px solid var(--dk-accent); outline-offset:2px; }
+.sbtn .se { display:block; font-size:1.2rem; margin-bottom:4px; line-height:1; }
+.sbtn .sn { display:block; font-size:1.3rem; font-weight:600; color:var(--dk-text); margin-bottom:4px; transition:color 0.2s; }
+.sbtn .sl { display:block; font-size:10px; letter-spacing:0.02em; }
+/* Baseline btn */
+.sbtn.is-bl { border-color:rgba(200,169,126,0.55); }
+.sbtn.is-bl::after {
+  content:'✦ Baseline';
+  position:absolute; top:-26px; left:50%; transform:translateX(-50%);
+  font-size:9px; letter-spacing:0.07em; text-transform:uppercase;
+  color:var(--dk-accent); background:var(--dk-surface);
+  border:1px solid rgba(200,169,126,0.45); border-radius:5px;
+  padding:2px 7px; white-space:nowrap; font-weight:600;
+  pointer-events:none; z-index:2;
+}
+.sbtn.is-bl .bl-line {
+  display:block; position:absolute; bottom:0; left:0; right:0;
+  height:3px; background:var(--dk-accent);
+  border-radius:0 0 14px 14px; opacity:0.55;
+}
+.sbtn:hover {
+  border-color:var(--dk-accent); background:rgba(200,169,126,0.09);
+  color:var(--dk-text); transform:translateY(-3px);
+  box-shadow:0 8px 24px rgba(0,0,0,0.3);
+}
+.sbtn.sel {
+  border-color:var(--dk-accent); background:rgba(200,169,126,0.16);
+  color:var(--dk-accent); transform:translateY(-3px);
+  box-shadow:0 8px 24px rgba(200,169,126,0.15);
+}
+.sbtn.sel .sn { color:var(--dk-accent); }
+.scale-range {
+  display:flex; justify-content:space-between;
+  font-size:11px; color:var(--dk-muted); padding:0 2px;
+}
+
+/* Live hormone panel */
+.live-panel {
+  background:var(--dk-surface); border:1px solid var(--dk-border);
+  border-radius:22px; padding:26px;
+  margin-bottom:22px; display:none; animation:fadeUp 0.5s ease both;
+}
+.live-panel.vis { display:block; }
+.lp-head {
+  display:flex; align-items:center; justify-content:space-between; margin-bottom:18px;
+}
+.lp-title { font-size:11px; letter-spacing:0.25em; text-transform:uppercase; color:var(--dk-muted); font-weight:500; }
+.lp-legend { display:flex; gap:12px; font-size:10px; color:var(--dk-muted); }
+.lp-legend span { display:flex; align-items:center; gap:5px; }
+.leg-dash { width:14px; height:0; border-top:2px dashed var(--dk-base); flex-shrink:0; }
+.h-row { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px; }
+.h-cell {
+  background:var(--dk-surf2); border-radius:13px; padding:14px;
+  border:1px solid var(--dk-border); transition:border-color 0.4s;
+}
+.h-cell.hap { border-color:rgba(244,162,97,0.2); }
+.h-cell.sad { border-color:rgba(69,123,157,0.2); }
+.hc-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:9px; }
+.hc-name { font-size:11px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; }
+.hc-ico  { font-size:1.1rem; }
+.hc-bw   { position:relative; height:8px; margin-bottom:7px; }
+.hc-track{ position:absolute; inset:0; background:var(--dk-border); border-radius:99px; overflow:hidden; }
+.hc-bar  { height:100%; border-radius:99px; transition:width 0.9s cubic-bezier(0.4,0,0.2,1) 0.15s; width:0%; position:relative; }
+.hc-bar::after {
+  content:''; position:absolute; right:-3px; top:50%; transform:translateY(-50%);
+  width:8px; height:8px; border-radius:50%; background:inherit;
+  border:2px solid var(--dk-bg); box-shadow:0 0 6px currentColor; z-index:3;
+}
+.hc-bline { position:absolute; top:-5px; bottom:-5px; width:0; border-left:2px dashed var(--dk-base); z-index:2; pointer-events:none; }
+.hc-blbl  { position:absolute; top:-20px; left:50%; transform:translateX(-50%); font-size:8px; color:var(--dk-muted); white-space:nowrap; background:var(--dk-surf2); padding:1px 4px; border-radius:3px; }
+.hc-foot  { display:flex; justify-content:space-between; align-items:center; font-size:11px; }
+.hc-desc  { color:var(--dk-muted); }
+.hc-pct   { font-weight:600; font-size:13px; color:var(--dk-text); transition:color 0.4s; }
+.hc-pct.good   { color:#6ec97a; }
+.hc-pct.low    { color:#e06c75; }
+.hc-pct.norm   { color:var(--dk-accent); }
+/* Mood */
+.mood-row {
+  display:flex; align-items:center; gap:12px;
+  padding:14px 18px; border-radius:13px;
+  border:1px solid var(--dk-border); background:var(--dk-surf2); transition:all 0.4s;
+}
+.mood-face  { font-size:2rem; transition:all 0.3s; line-height:1; }
+.mood-label { font-size:14px; font-weight:500; color:var(--dk-text); }
+.mood-sub   { font-size:12px; color:var(--dk-muted); margin-top:1px; }
+
+/* Result */
+.result-sec { display:none; animation:fadeUp 0.6s ease both; }
+.result-sec.vis { display:block; }
+.result-card {
+  background:var(--dk-surface); border:1px solid var(--dk-border);
+  border-radius:24px; padding:40px 32px;
+  text-align:center; margin-bottom:18px; position:relative; overflow:hidden;
+}
+.result-card::after {
+  content:''; position:absolute; inset:0;
+  background:radial-gradient(ellipse 80% 50% at 50% 0%,var(--happy-glow),transparent 70%);
+  pointer-events:none;
+}
+.result-card.stressed::after {
+  background:radial-gradient(ellipse 80% 50% at 50% 0%,var(--sad-glow),transparent 70%);
+}
+.r-emoji { font-size:3.8rem; display:block; margin-bottom:14px; }
+.r-title { font-family:'Playfair Display',serif; font-size:1.9rem; margin-bottom:12px; color:var(--dk-text); }
+.r-desc  { color:var(--dk-muted); font-size:15px; line-height:1.75; max-width:420px; margin:0 auto 26px; }
+.rh-sec  { margin-bottom:24px; }
+.rh-sec-title {
+  font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--dk-muted);
+  margin-bottom:12px; display:flex; align-items:center; gap:8px;
+}
+.rh-sec-title::after { content:''; flex:1; height:1px; background:var(--dk-border); }
+.rh-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; text-align:left; }
+.rhi {
+  background:var(--dk-surf2); border:1px solid var(--dk-border);
+  border-radius:12px; padding:13px;
+}
+.rhi-name { font-size:11px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:8px; display:flex; align-items:center; gap:5px; }
+.rhi-bw  { position:relative; height:7px; margin-bottom:7px; }
+.rhi-trk { position:absolute; inset:0; background:var(--dk-border); border-radius:99px; overflow:hidden; }
+.rhi-bar { height:100%; border-radius:99px; transition:width 1s cubic-bezier(0.4,0,0.2,1) 0.3s; width:0%; }
+.rhi-bl  { position:absolute; top:-4px; bottom:-4px; width:0; border-left:2px dashed var(--dk-base); z-index:2; pointer-events:none; }
+.rhi-bltxt { position:absolute; top:-18px; left:50%; transform:translateX(-50%); font-size:8px; color:var(--dk-muted); white-space:nowrap; background:var(--dk-surf2); padding:1px 4px; border-radius:3px; }
+.rhi-foot { display:flex; justify-content:space-between; font-size:11px; color:var(--dk-muted); }
+.rhi-foot strong { color:var(--dk-text); font-weight:600; }
+/* Tips */
+.tips-head {
+  font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--dk-muted);
+  margin-bottom:12px; display:flex; align-items:center; gap:8px;
+}
+.tips-head::after { content:''; flex:1; height:1px; background:var(--dk-border); }
+.tips-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(155px,1fr)); gap:9px; text-align:left; margin-bottom:24px; }
+.tip {
+  background:var(--dk-surf2); border:1px solid var(--dk-border);
+  border-radius:12px; padding:14px; font-size:13px; line-height:1.55; color:var(--dk-muted);
+}
+.tip strong { color:var(--dk-text); display:block; margin-bottom:3px; font-size:13px; }
+.restart-btn {
+  background:linear-gradient(135deg,var(--dk-accent),#e8c99a); color:#0d0f14;
+  border:none; border-radius:12px; padding:14px 38px;
+  font-family:'DM Sans',sans-serif; font-size:14px; font-weight:600;
+  cursor:pointer; letter-spacing:0.04em; transition:all 0.2s;
+}
+.restart-btn:hover { transform:translateY(-2px); opacity:0.9; }
+/* Disclaimer */
+.disclaimer {
+  margin-top:36px; padding:18px; border:1px solid var(--dk-border);
+  border-radius:13px; background:var(--dk-surface);
+  font-size:12px; color:var(--dk-muted); line-height:1.65; text-align:center;
+}
+.disclaimer strong { color:var(--dk-text); }
+
+/* ═══════════════════════════════════════════
+   ★★★  PANEL B — REFERENCE GUIDE (light)
+═══════════════════════════════════════════ */
+#panel-ref {
+  background: var(--lt-bg);
+  color: var(--lt-ink);
+  min-height: 100vh;
+}
+
+.ref-page { max-width:1140px; margin:0 auto; padding:52px 28px 100px; }
+
+.ref-masthead {
+  display:grid; grid-template-columns:1fr auto;
+  align-items:end; border-bottom:2px solid var(--lt-ink);
+  padding-bottom:16px; margin-bottom:48px;
+  animation:fadeIn 0.7s ease both;
+}
+.ref-tag {
+  font-size:10px; letter-spacing:0.35em; text-transform:uppercase;
+  color:var(--lt-accent); font-weight:600; margin-bottom:8px;
+}
+.ref-masthead h2 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2.2rem,5vw,3.8rem); font-weight:300; line-height:1; color:var(--lt-ink);
+}
+.ref-masthead h2 em { font-style:italic; color:var(--lt-accent); }
+.ref-meta { text-align:right; font-size:12px; color:var(--lt-ink3); line-height:1.6; padding-bottom:4px; }
+
+/* Section heads */
+.sec-head {
+  display:flex; align-items:center; gap:14px;
+  margin-bottom:22px; margin-top:52px;
+}
+.sec-head:first-of-type { margin-top:0; }
+.sec-head h3 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.55rem; font-weight:400; color:var(--lt-ink); white-space:nowrap;
+}
+.sec-rule { flex:1; height:1px; background:var(--lt-rule); }
+.sec-num  { font-size:10px; letter-spacing:0.2em; color:var(--lt-ink3); text-transform:uppercase; font-weight:600; }
+
+/* Hormone cards */
+.hor-grid {
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr));
+  gap:14px; margin-bottom:52px;
+}
+.hor-card {
+  background:var(--lt-paper); border:1px solid var(--lt-rule);
+  border-radius:16px; padding:20px 22px;
+  position:relative; overflow:hidden;
+  animation:slideUp 0.5s ease both;
+  transition:transform 0.2s, box-shadow 0.2s;
+}
+.hor-card:hover { transform:translateY(-3px); box-shadow:0 12px 32px rgba(0,0,0,0.07); }
+.hor-card::before {
+  content:''; position:absolute; left:0; top:0; bottom:0; width:4px;
+  border-radius:16px 0 0 16px;
+}
+.hor-card[data-h="serotonin"]::before  { background:var(--serotonin); }
+.hor-card[data-h="dopamine"]::before   { background:var(--dopamine); }
+.hor-card[data-h="cortisol"]::before   { background:var(--cortisol); }
+.hor-card[data-h="oxytocin"]::before   { background:var(--oxytocin); }
+.hor-card[data-h="endorphin"]::before  { background:var(--endorphin); }
+.hor-card[data-h="adrenaline"]::before { background:var(--adrenaline); }
+.hor-card[data-h="melatonin"]::before  { background:var(--melatonin); }
+.hc2-top  { display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px; }
+.hc2-icon { font-size:1.9rem; line-height:1; }
+.hc2-badge {
+  font-size:9px; letter-spacing:0.12em; text-transform:uppercase;
+  font-weight:600; padding:3px 9px; border-radius:99px; border:1px solid currentColor; opacity:0.7;
+}
+.hc2-name { font-family:'Cormorant Garamond',serif; font-size:1.4rem; font-weight:600; color:var(--lt-ink); margin-bottom:2px; }
+.hc2-role { font-size:12px; color:var(--lt-ink3); margin-bottom:13px; font-weight:300; }
+.hc2-lw   { margin-bottom:12px; }
+.hc2-ll   { display:flex; justify-content:space-between; font-size:10px; color:var(--lt-ink3); margin-bottom:5px; letter-spacing:0.05em; }
+.hc2-ll strong { color:var(--lt-ink); font-weight:600; }
+.hc2-bg   { height:6px; background:var(--lt-rule); border-radius:99px; overflow:hidden; }
+.hc2-fill { height:100%; border-radius:99px; transition:width 1s cubic-bezier(0.4,0,0.2,1) var(--delay,0s); width:0%; }
+.hc2-tags { display:flex; flex-wrap:wrap; gap:5px; margin-bottom:12px; }
+.hc2-tag  { font-size:11px; padding:3px 10px; border-radius:99px; border:1px solid var(--lt-rule); background:var(--lt-bg); color:var(--lt-ink2); }
+.hc2-trg  { font-size:12px; color:var(--lt-ink3); line-height:1.65; border-top:1px solid var(--lt-rule); padding-top:11px; }
+.hc2-trg strong { color:var(--lt-ink2); font-weight:500; }
+
+/* Mindfulness callout */
+.mindful-box {
+  background:linear-gradient(135deg,rgba(58,171,140,0.1),rgba(52,183,110,0.06));
+  border:1px solid rgba(58,171,140,0.35);
+  border-radius:18px; padding:24px 26px; margin-bottom:52px;
+}
+.mindful-box h3 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.4rem; font-weight:400; color:var(--lt-ink); margin-bottom:10px;
+}
+.mindful-box h3 em { font-style:italic; color:#2a8a72; }
+.mindful-grid {
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:12px; margin-top:14px;
+}
+.mindful-item {
+  background:rgba(255,255,255,0.6); border-radius:12px; padding:14px;
+  border:1px solid rgba(58,171,140,0.2);
+}
+.mindful-item .mi-icon { font-size:1.4rem; margin-bottom:6px; display:block; }
+.mindful-item .mi-title { font-size:12px; font-weight:600; color:var(--lt-ink); margin-bottom:4px; }
+.mindful-item .mi-text  { font-size:11px; color:var(--lt-ink3); line-height:1.55; }
+
+/* Spectrum */
+.spectrum-wrap {
+  background:var(--lt-paper); border:1px solid var(--lt-rule);
+  border-radius:18px; padding:24px 24px 20px;
+  margin-bottom:52px; overflow-x:auto;
+}
+.spec-title { font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:var(--lt-ink3); font-weight:600; margin-bottom:18px; }
+.spec-track { display:flex; height:48px; border-radius:12px; overflow:hidden; min-width:500px; margin-bottom:10px; }
+.spec-seg   { flex:1; display:flex; align-items:center; justify-content:center; font-size:1.3rem; cursor:default; transition:flex 0.2s; }
+.spec-seg:hover { flex:1.6; }
+.spec-lbls  { display:flex; min-width:500px; }
+.spec-lbl   { flex:1; font-size:10px; color:var(--lt-ink3); text-align:center; padding-top:5px; letter-spacing:0.03em; }
+
+/* Mood table */
+.mood-tbl { width:100%; border-collapse:collapse; margin-bottom:52px; font-size:13px; }
+.mood-tbl thead th {
+  text-align:left; padding:10px 14px;
+  font-size:10px; letter-spacing:0.15em; text-transform:uppercase;
+  color:var(--lt-ink3); font-weight:600; border-bottom:2px solid var(--lt-rule);
+}
+.mood-tbl tbody tr { border-bottom:1px solid var(--lt-rule); transition:background 0.15s; animation:slideUp 0.4s ease both; }
+.mood-tbl tbody tr:hover { background:rgba(0,0,0,0.02); }
+.mood-tbl td { padding:12px 14px; vertical-align:middle; }
+.mood-chip {
+  display:inline-flex; align-items:center; gap:7px; padding:5px 12px;
+  border-radius:99px; font-size:12px; font-weight:500; white-space:nowrap;
+  border:1.5px solid currentColor;
+}
+.mood-desc { color:var(--lt-ink2); line-height:1.5; max-width:260px; }
+.mini-row  { display:flex; flex-direction:column; gap:5px; min-width:150px; }
+.mini-h    { display:flex; align-items:center; gap:7px; }
+.mini-name { font-size:9px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; width:58px; flex-shrink:0; color:var(--lt-ink3); }
+.mini-bg   { flex:1; height:5px; background:var(--lt-rule); border-radius:99px; overflow:hidden; }
+.mini-bar  { height:100%; border-radius:99px; transition:width 1s ease var(--delay,0s); width:0%; }
+.mini-val  { font-size:9px; color:var(--lt-ink3); width:26px; text-align:right; flex-shrink:0; }
+
+/* Note box */
+.note-box {
+  background:var(--lt-paper); border-left:3px solid var(--lt-accent);
+  border-radius:0 12px 12px 0; padding:15px 18px;
+  font-size:13px; color:var(--lt-ink2); line-height:1.7; margin-top:36px;
+}
+.note-box strong { color:var(--lt-ink); }
+
+/* ═══════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════ */
+.site-footer {
+  background: rgba(0,0,0,0.4);
+  border-top: 1px solid var(--dk-border);
+  padding: 28px 24px; text-align: center;
+  font-size: 12px; color: var(--dk-muted);
+  position: relative; z-index: 1;
+}
+.site-footer a { color: var(--dk-accent); text-decoration: none; }
+
+/* ═══════════════════════════════════════════
+   ANIMATIONS
+═══════════════════════════════════════════ */
+@keyframes fadeIn  { from{opacity:0} to{opacity:1} }
+@keyframes fadeDown{ from{opacity:0;transform:translateY(-16px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeUp  { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+@keyframes slideUp { from{opacity:0;transform:translateY(14px)} to{opacity:1;transform:translateY(0)} }
+
+/* ═══════════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════════ */
+@media(max-width:640px){
+  .nav-tagline { display:none; }
+  .sbtn .sl { display:none; }
+  .h-row, .rh-grid { grid-template-columns:1fr; }
+  .q-card, .result-card { padding:22px 16px; }
+  .ref-masthead { grid-template-columns:1fr; gap:8px; }
+  .ref-meta { text-align:left; }
+  .mood-tbl thead th:nth-child(3), .mood-tbl td:nth-child(3) { display:none; }
+  .hc-blbl, .rhi-bltxt { display:none; }
+}
+@media(max-width:420px){
+  .nav-tabs { gap:2px; }
+  .nav-tab  { padding:7px 12px; font-size:12px; }
+  .nav-tab .tab-icon { display:none; }
+}
+</style>
+</head>
+
+<body>
+<a href="#panel-quiz" class="skip-link">Skip to main content</a>
+
+<!-- ═══════════════════════════════════════
+  STICKY NAV
+═══════════════════════════════════════ -->
+<nav class="site-nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#" class="nav-brand" aria-label="Mind Mirror home">
+      <span class="nav-brand-icon">🪞</span>
+      <span class="nav-brand-name">Mind <em>Mirror</em></span>
+    </a>
+
+    <div class="nav-tabs" role="tablist" aria-label="App sections">
+      <button class="nav-tab active" role="tab" aria-selected="true"
+        aria-controls="panel-quiz" id="tab-quiz" onclick="switchTab('quiz')">
+        <span class="tab-icon">🧠</span> Stress Check
+      </button>
+      <button class="nav-tab" role="tab" aria-selected="false"
+        aria-controls="panel-ref" id="tab-ref" onclick="switchTab('ref')">
+        <span class="tab-icon">📊</span> Mood & Hormones
+      </button>
+    </div>
+
+    <div class="nav-tagline">
+      <span>🌿</span> Stress · Mindfulness · Hormones
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════
+  PANEL A — STRESS QUIZ
+═══════════════════════════════════════ -->
+<div class="panel active" id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz">
+  <div class="quiz-wrap">
+
+    <header class="quiz-header" role="banner">
+      <div class="quiz-eyebrow">Stress &amp; Mindfulness Check</div>
+      <h1>Mind <em>Mirror</em></h1>
+      <p>Answer 8 questions to see how stress is affecting your key hormones — and get mindfulness-based tips to restore balance.</p>
+    </header>
+
+    <div class="progress-wrap" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" aria-label="Quiz progress">
+      <div class="progress-header">
+        <span id="progress-label">Question 1 of 8</span>
+        <div class="progress-steps" id="progress-steps" aria-hidden="true"></div>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+    </div>
+
+    <main id="quiz-main" role="main">
+      <section id="questions-section">
+        <div id="q-container"></div>
+
+        <!-- Live Hormone Panel -->
+        <aside class="live-panel" id="live-panel" aria-label="Live hormone estimate" aria-live="polite">
+          <div class="lp-head">
+            <div class="lp-title">Live Hormone Estimate</div>
+            <div class="lp-legend"><span><span class="leg-dash"></span> Healthy baseline</span></div>
+          </div>
+          <div class="h-row">
+            <div class="h-cell hap">
+              <div class="hc-top"><div class="hc-name" style="color:var(--serotonin)">Serotonin</div><span class="hc-ico">☀️</span></div>
+              <div class="hc-bw"><div class="hc-track"><div class="hc-bar" id="hb-serotonin" style="background:var(--serotonin)"></div></div><div class="hc-bline" style="left:72%"><span class="hc-blbl">Normal</span></div></div>
+              <div class="hc-foot"><span class="hc-desc">Mood stabilizer</span><span class="hc-pct" id="hp-serotonin">—</span></div>
+            </div>
+            <div class="h-cell hap">
+              <div class="hc-top"><div class="hc-name" style="color:var(--dopamine)">Dopamine</div><span class="hc-ico">⚡</span></div>
+              <div class="hc-bw"><div class="hc-track"><div class="hc-bar" id="hb-dopamine" style="background:var(--dopamine)"></div></div><div class="hc-bline" style="left:68%"><span class="hc-blbl">Normal</span></div></div>
+              <div class="hc-foot"><span class="hc-desc">Reward &amp; drive</span><span class="hc-pct" id="hp-dopamine">—</span></div>
+            </div>
+            <div class="h-cell sad">
+              <div class="hc-top"><div class="hc-name" style="color:var(--cortisol)">Cortisol</div><span class="hc-ico">⚠️</span></div>
+              <div class="hc-bw"><div class="hc-track"><div class="hc-bar" id="hb-cortisol" style="background:var(--cortisol)"></div></div><div class="hc-bline" style="left:30%"><span class="hc-blbl">Normal</span></div></div>
+              <div class="hc-foot"><span class="hc-desc">Stress hormone</span><span class="hc-pct" id="hp-cortisol">—</span></div>
+            </div>
+            <div class="h-cell hap">
+              <div class="hc-top"><div class="hc-name" style="color:var(--endorphin)">Endorphins</div><span class="hc-ico">🌿</span></div>
+              <div class="hc-bw"><div class="hc-track"><div class="hc-bar" id="hb-endorphin" style="background:var(--endorphin)"></div></div><div class="hc-bline" style="left:65%"><span class="hc-blbl">Normal</span></div></div>
+              <div class="hc-foot"><span class="hc-desc">Natural painkiller</span><span class="hc-pct" id="hp-endorphin">—</span></div>
+            </div>
+          </div>
+          <div class="mood-row" id="mood-row">
+            <div class="mood-face" id="mood-face" aria-hidden="true">🌤️</div>
+            <div>
+              <div class="mood-label" id="mood-label">Answering…</div>
+              <div class="mood-sub" id="mood-sub">Hormone picture updates as you answer</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Results -->
+      <section class="result-sec" id="result-sec" aria-label="Your stress results">
+        <div class="result-card" id="result-card">
+          <span class="r-emoji" id="r-emoji" aria-hidden="true">😊</span>
+          <h2 class="r-title" id="r-title">Results</h2>
+          <p class="r-desc" id="r-desc"></p>
+          <div class="rh-sec">
+            <div class="rh-sec-title">Your Hormone Profile</div>
+            <div class="rh-grid" id="rh-grid"></div>
+          </div>
+          <div class="tips-head">Mindfulness &amp; Wellness Tips</div>
+          <div class="tips-grid" id="tips-grid"></div>
+          <button class="restart-btn" onclick="restart()" aria-label="Retake the stress check quiz">Take Again</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="disclaimer" role="contentinfo">
+      <strong>Disclaimer:</strong> This quiz is for educational purposes only. Hormone estimates are based on self-reported symptoms — not clinical measurement. This is not a medical diagnosis. If experiencing significant distress, please consult a healthcare professional.
+    </footer>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+  PANEL B — REFERENCE GUIDE
+═══════════════════════════════════════ -->
+<div class="panel" id="panel-ref" role="tabpanel" aria-labelledby="tab-ref">
+  <div class="ref-page">
+
+    <header class="ref-masthead">
+      <div>
+        <div class="ref-tag">Mind Mirror · Mindfulness &amp; Hormone Reference</div>
+        <h2>Moods, Stress &amp; <em>Hormones</em></h2>
+      </div>
+      <div class="ref-meta">7 hormones · 12 moods<br>Complete wellness reference</div>
+    </header>
+
+    <!-- Mindfulness callout -->
+    <div class="mindful-box">
+      <h3>How <em>Mindfulness</em> Rebalances Your Hormones</h3>
+      <p style="font-size:13px;color:var(--lt-ink3);line-height:1.7;max-width:700px">Mindfulness and stress-reduction practices directly influence your neurochemistry. Regular mindfulness lowers cortisol, boosts serotonin, and supports healthy dopamine regulation — creating a cascade of positive hormonal effects.</p>
+      <div class="mindful-grid">
+        <div class="mindful-item"><span class="mi-icon">🧘</span><div class="mi-title">Meditation</div><div class="mi-text">Reduces cortisol by up to 30%, boosts serotonin and endorphin production over weeks of practice.</div></div>
+        <div class="mindful-item"><span class="mi-icon">🌬️</span><div class="mi-title">Deep Breathing</div><div class="mi-text">4-7-8 breathing activates the vagus nerve, rapidly lowering cortisol and adrenaline within minutes.</div></div>
+        <div class="mindful-item"><span class="mi-icon">🌿</span><div class="mi-title">Nature Exposure</div><div class="mi-text">10 minutes in greenery measurably reduces cortisol and adrenaline while increasing serotonin.</div></div>
+        <div class="mindful-item"><span class="mi-icon">🚶</span><div class="mi-title">Mindful Movement</div><div class="mi-text">Walking or yoga boosts endorphins and serotonin, and gradually lowers baseline cortisol levels.</div></div>
+        <div class="mindful-item"><span class="mi-icon">😴</span><div class="mi-title">Sleep Hygiene</div><div class="mi-text">Quality sleep resets cortisol rhythm, restores serotonin reserves, and regulates dopamine receptors.</div></div>
+      </div>
+    </div>
+
+    <!-- Section 1: Hormones -->
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h3>The 7 Key Hormones</h3>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="hor-grid" id="hor-grid"></div>
+
+    <!-- Section 2: Spectrum -->
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h3>Emotional Spectrum</h3>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="spectrum-wrap">
+      <div class="spec-title">High-energy positive → low-energy negative states</div>
+      <div class="spec-track" id="spec-track"></div>
+      <div class="spec-lbls"  id="spec-lbls"></div>
+    </div>
+
+    <!-- Section 3: Mood Table -->
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h3>Moods × Hormone Levels</h3>
+      <div class="sec-rule"></div>
+    </div>
+    <div style="overflow-x:auto">
+      <table class="mood-tbl" id="mood-tbl">
+        <thead><tr>
+          <th>Mood</th>
+          <th>Description</th>
+          <th>Hormone Profile</th>
+          <th>Common Trigger</th>
+        </tr></thead>
+        <tbody id="mood-tbody"></tbody>
+      </table>
+    </div>
+
+    <div class="note-box">
+      <strong>⚕️ Note:</strong> These hormone levels are <em>relative estimates</em> based on general research, not clinical measurements. This guide is for educational and mindfulness purposes only — consult a healthcare professional for medical advice. Mindfulness practices can help support hormonal balance as part of a holistic wellness approach.
+    </div>
+
+  </div>
+</div>
+
+<!-- SITE FOOTER -->
+<footer class="site-footer" role="contentinfo">
+  <p>Mind Mirror &mdash; Free Stress Check &amp; Mindfulness Hormone Guide &mdash; For educational purposes only.</p>
+  <p style="margin-top:6px">Keywords: <a href="#" onclick="return false">stress relief</a> · <a href="#" onclick="return false">mindfulness</a> · <a href="#" onclick="return false">cortisol reduction</a> · <a href="#" onclick="return false">hormone balance</a> · <a href="#" onclick="return false">mental wellness</a></p>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════
+  JAVASCRIPT
+═══════════════════════════════════════════════════ -->
+<script>
+/* ─── Tab switching ─────────────────────── */
+function switchTab(id) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+  document.getElementById('panel-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  document.getElementById('tab-'+id).setAttribute('aria-selected','true');
+  window.scrollTo({top:0, behavior:'smooth'});
+  if (id === 'ref') initRef();
+}
+
+/* ═══════════════════════════════════════════
+   QUIZ DATA & LOGIC
+═══════════════════════════════════════════ */
+const QUESTIONS = [
+  "How overwhelmed do you feel by your daily responsibilities?",
+  "How often do you have trouble sleeping or wake up feeling tired?",
+  "How difficult is it to concentrate or make decisions right now?",
+  "How irritable, anxious, or on-edge are you feeling today?",
+  "How much physical tension do you carry — headaches, tight shoulders, stomach knots?",
+  "How starved of personal time and quiet space do you feel?",
+  "How disconnected do you feel from people you care about?",
+  "How much has your enjoyment of things you normally love dropped?"
+];
+
+const SCALE_OPTS = [
+  {num:"1",emoji:"😌",label:"Not at all",  isBl:false},
+  {num:"2",emoji:"🙂",label:"Rarely",      isBl:true },
+  {num:"3",emoji:"😐",label:"Sometimes",   isBl:false},
+  {num:"4",emoji:"😟",label:"Often",       isBl:false},
+  {num:"5",emoji:"😰",label:"Always",      isBl:false}
+];
+
+const Q_BASELINES = { serotonin:72, dopamine:68, cortisol:30, endorphin:65 };
+
+let answers=[], current=0;
+
+function computeH(ans) {
+  if (!ans.length) return null;
+  const avg = ans.reduce((a,b)=>a+b,0)/ans.length;
+  const sr = (avg-1)/4;
+  return {
+    serotonin: Math.round((1-sr*0.76)*100),
+    dopamine:  Math.round((1-sr*0.66)*100),
+    cortisol:  Math.round((0.14+sr*0.82)*100),
+    endorphin: Math.round((1-sr*0.72)*100)
+  };
+}
+
+function pctCls(k,v) {
+  const b=Q_BASELINES[k];
+  if(k==='cortisol') return v>b+14?'low':v<b-10?'good':'norm';
+  return v>=b-5?'good':v<b-20?'low':'norm';
+}
+
+function getMood(h) {
+  if(!h) return {face:'🌤️',label:'Answering…',sub:'Hormone picture updates as you answer'};
+  const s=(h.serotonin+h.dopamine+h.endorphin)/3-h.cortisol*0.42;
+  if(s>=68) return {face:'😊',label:'Feeling Good',sub:'Happy hormones are flowing — great job!'};
+  if(s>=54) return {face:'🙂',label:'Mildly Positive',sub:'Some stress, but largely manageable'};
+  if(s>=38) return {face:'😐',label:'Neutral / Mixed',sub:'Cortisol starting to suppress mood hormones'};
+  if(s>=22) return {face:'😔',label:'Under Pressure',sub:'Stress hormones are clearly elevated'};
+  return {face:'😟',label:'High Stress',sub:'Time to prioritise rest and mindfulness'};
+}
+
+function updateLivePanel(ans) {
+  document.getElementById('live-panel').classList.add('vis');
+  const h=computeH(ans); if(!h) return;
+  ['serotonin','dopamine','cortisol','endorphin'].forEach(k=>{
+    document.getElementById('hb-'+k).style.width=h[k]+'%';
+    const el=document.getElementById('hp-'+k);
+    el.textContent=h[k]+'%';
+    el.className='hc-pct '+pctCls(k,h[k]);
+  });
+  const m=getMood(h);
+  document.getElementById('mood-face').textContent=m.face;
+  document.getElementById('mood-label').textContent=m.label;
+  document.getElementById('mood-sub').textContent=m.sub;
+}
+
+function updateProgress(i) {
+  const pct=Math.round((i/QUESTIONS.length)*100);
+  document.getElementById('progress-fill').style.width=pct+'%';
+  document.getElementById('progress-label').textContent=`Question ${i+1} of ${QUESTIONS.length}`;
+  document.querySelector('.progress-wrap').setAttribute('aria-valuenow',i);
+  const steps=document.getElementById('progress-steps');
+  steps.innerHTML='';
+  for(let j=0;j<QUESTIONS.length;j++){
+    const d=document.createElement('div');
+    d.className='pdot'+(j<i?' done':j===i?' active':'');
+    d.setAttribute('aria-hidden','true');
+    steps.appendChild(d);
+  }
+}
+
+function renderQ(i) {
+  const c=document.getElementById('q-container');
+  const card=document.createElement('div');
+  card.className='q-card'; card.setAttribute('role','group'); card.setAttribute('aria-labelledby','qt'+i);
+  card.innerHTML=`
+    <div class="q-num" aria-hidden="true">Question ${i+1} / ${QUESTIONS.length}</div>
+    <div class="q-txt" id="qt${i}">${QUESTIONS[i]}</div>
+    <div class="scale-outer">
+      <div class="scale" role="radiogroup" aria-labelledby="qt${i}">
+        ${SCALE_OPTS.map((s,j)=>`
+          <button class="sbtn${s.isBl?' is-bl':''}" role="radio" aria-checked="false"
+            aria-label="${s.label} (${s.num} of 5)" onclick="selectA(${i},${j+1},this)">
+            ${s.isBl?'<span class="bl-line"></span>':''}
+            <span class="se" aria-hidden="true">${s.emoji}</span>
+            <span class="sn" aria-hidden="true">${s.num}</span>
+            <span class="sl">${s.label}</span>
+          </button>`).join('')}
+      </div>
+    </div>
+    <div class="scale-range" aria-hidden="true"><span>😌 Low stress</span><span>😰 High stress</span></div>`;
+  c.innerHTML=''; c.appendChild(card);
+  updateProgress(i);
+  requestAnimationFrame(()=>{ card.querySelector('.sbtn').focus(); });
+}
+
+function selectA(qi,val,btn) {
+  btn.closest('.scale').querySelectorAll('.sbtn').forEach(b=>{ b.classList.remove('sel'); b.setAttribute('aria-checked','false'); });
+  btn.classList.add('sel'); btn.setAttribute('aria-checked','true');
+  btn.closest('.q-card').classList.add('answered');
+  answers[qi]=val;
+  updateLivePanel(answers.filter(a=>a!==undefined));
+  setTimeout(()=>{ if(qi<QUESTIONS.length-1){ current=qi+1; renderQ(current); } else showResult(); }, 520);
+}
+
+function showResult() {
+  document.getElementById('questions-section').style.display='none';
+  document.getElementById('progress-wrap').style.display='none';
+  const h=computeH(answers);
+  const avg=answers.reduce((a,b)=>a+b,0)/answers.length;
+  const card=document.getElementById('result-card');
+  document.getElementById('result-sec').classList.add('vis');
+
+  /* Hormone bars */
+  const HM=[
+    {key:'serotonin',name:'Serotonin', color:'var(--serotonin)',icon:'☀️',role:'Mood stabilizer'},
+    {key:'dopamine', name:'Dopamine',  color:'var(--dopamine)', icon:'⚡',role:'Reward & drive'},
+    {key:'cortisol', name:'Cortisol',  color:'var(--cortisol)',icon:'⚠️',role:'Stress hormone'},
+    {key:'endorphin',name:'Endorphins',color:'var(--endorphin)',icon:'🌿',role:'Natural painkiller'}
+  ];
+  document.getElementById('rh-grid').innerHTML=HM.map(d=>{
+    const bl=Q_BASELINES[d.key], val=h[d.key], cls=pctCls(d.key,val);
+    const status=d.key==='cortisol'?(val>bl+14?'↑ Elevated':val<bl-10?'↓ Low':'✓ Normal'):(val>=bl-5?'✓ Good':val<bl-20?'↓ Low':'~ Reduced');
+    return `<div class="rhi">
+      <div class="rhi-name" style="color:${d.color}">${d.icon} ${d.name}</div>
+      <div class="rhi-bw"><div class="rhi-trk"><div class="rhi-bar" style="background:${d.color};width:${val}%"></div></div>
+        <div class="rhi-bl" style="left:${bl}%"><span class="rhi-bltxt">Normal ${bl}%</span></div></div>
+      <div class="rhi-foot"><span>${d.role}</span><strong class="${cls}">${val}% · ${status}</strong></div>
+    </div>`;
+  }).join('');
+
+  if(avg<=2.2){
+    document.getElementById('r-emoji').textContent='😊';
+    document.getElementById('r-title').textContent="You're in a Great Place";
+    card.classList.remove('stressed');
+    document.getElementById('r-desc').textContent='Your stress is low and happy hormones are near or above their healthy baselines. Mindfulness habits are clearly working for you.';
+    document.getElementById('tips-grid').innerHTML=`
+      <div class="tip"><strong>🌞 Keep it up</strong>Consistent sleep, movement, and social connection maintain your balance.</div>
+      <div class="tip"><strong>🧘 Daily mindfulness</strong>Even 5 mins of mindful breathing keeps cortisol suppressed long-term.</div>
+      <div class="tip"><strong>🎵 Seek novelty</strong>Dopamine loves new experiences — try something different this week.</div>`;
+  } else if(avg<=3.4){
+    document.getElementById('r-emoji').textContent='😐';
+    document.getElementById('r-title').textContent='Mild to Moderate Stress';
+    card.classList.add('stressed');
+    document.getElementById('r-desc').textContent='Cortisol is rising above baseline while mood hormones dip slightly. Consistent mindfulness and small daily habits can restore your hormonal balance.';
+    document.getElementById('tips-grid').innerHTML=`
+      <div class="tip"><strong>🧘 Mindfulness practice</strong>10 mins of daily mindfulness measurably lowers cortisol over 4–6 weeks.</div>
+      <div class="tip"><strong>🚶 Mindful movement</strong>A 20-min walk in nature boosts serotonin and endorphins together.</div>
+      <div class="tip"><strong>💤 Protect sleep</strong>Cortisol spikes with sleep debt. Guard 7–8 hours consistently.</div>
+      <div class="tip"><strong>🤝 Connect</strong>Meaningful social moments release oxytocin and serotonin.</div>`;
+  } else {
+    document.getElementById('r-emoji').textContent='😟';
+    document.getElementById('r-title').textContent='High Stress Detected';
+    card.classList.add('stressed');
+    document.getElementById('r-desc').textContent='Cortisol is significantly above baseline and your mood hormones are suppressed. Mindfulness and professional support can help you restore balance.';
+    document.getElementById('tips-grid').innerHTML=`
+      <div class="tip"><strong>🌬️ Breathe now</strong>4-7-8 breathing activates the parasympathetic system and lowers cortisol within minutes.</div>
+      <div class="tip"><strong>🌿 Nature therapy</strong>10 minutes outside in greenery measurably reduces cortisol and adrenaline.</div>
+      <div class="tip"><strong>🆘 Talk to someone</strong>A therapist or counsellor can provide structured support for managing chronic stress.</div>
+      <div class="tip"><strong>🍎 Nourish yourself</strong>Regular meals prevent blood sugar swings that spike cortisol further.</div>`;
+  }
+
+  requestAnimationFrame(()=>{
+    document.querySelectorAll('.rhi-bar').forEach(b=>{ const w=b.style.width; b.style.width='0%'; setTimeout(()=>b.style.width=w,100); });
+  });
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function restart() {
+  answers=[]; current=0;
+  document.getElementById('questions-section').style.display='';
+  document.getElementById('progress-wrap').style.display='';
+  document.getElementById('result-sec').classList.remove('vis');
+  document.getElementById('live-panel').classList.remove('vis');
+  renderQ(0);
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ═══════════════════════════════════════════
+   REFERENCE DATA & RENDER
+═══════════════════════════════════════════ */
+const HORMONES=[
+  {key:'serotonin',name:'Serotonin',icon:'☀️',color:'#f4a261',badge:'Happy',baseline:72,
+   moods:['Content','Calm','Confident','Grateful'],
+   triggers:'<strong>↑ Boosted by:</strong> Sunlight, mindfulness, exercise, social bonding, gratitude<br><strong>↓ Lowered by:</strong> Chronic stress, isolation, poor sleep, low-carb diet',delay:0,
+   role:'Mood stabiliser · Wellbeing · Confidence'},
+  {key:'dopamine',name:'Dopamine',icon:'⚡',color:'#c94f6d',badge:'Reward',baseline:68,
+   moods:['Motivated','Focused','Excited','Driven'],
+   triggers:'<strong>↑ Boosted by:</strong> Achieving goals, novelty, music, completing tasks, mindful rewards<br><strong>↓ Lowered by:</strong> Failure, burnout, chronic stress, over-stimulation',delay:0.05,
+   role:'Motivation · Reward · Drive · Pleasure'},
+  {key:'cortisol',name:'Cortisol',icon:'⚠️',color:'#457b9d',badge:'Stress',baseline:30,
+   moods:['Stressed','Anxious','Alert','Overwhelmed'],
+   triggers:'<strong>↑ Elevated by:</strong> Deadlines, conflict, sleep deprivation, worry<br><strong>↓ Reduced by:</strong> Mindfulness meditation, laughter, exercise, deep breathing, nature',delay:0.1,
+   role:'Stress response · Alertness · Fight-or-flight'},
+  {key:'oxytocin',name:'Oxytocin',icon:'🤗',color:'#3aab8c',badge:'Bonding',baseline:60,
+   moods:['Loved','Trusting','Compassionate','Safe'],
+   triggers:'<strong>↑ Boosted by:</strong> Hugging, eye contact, kindness, deep conversations, petting animals<br><strong>↓ Lowered by:</strong> Betrayal, loneliness, rejection, social isolation',delay:0.15,
+   role:'Love · Trust · Social bonding · Empathy'},
+  {key:'endorphin',name:'Endorphins',icon:'🌿',color:'#e9c46a',badge:'Relief',baseline:65,
+   moods:['Euphoric','Resilient','Energised','Pain-free'],
+   triggers:'<strong>↑ Boosted by:</strong> Intense exercise, laughter, spicy food, yoga, mindful movement<br><strong>↓ Lowered by:</strong> Sedentary lifestyle, chronic pain, isolation, depression',delay:0.2,
+   role:'Natural painkiller · Euphoria · Resilience'},
+  {key:'adrenaline',name:'Adrenaline',icon:'🔥',color:'#7b4fb5',badge:'Fight/Flight',baseline:20,
+   moods:['Panicked','Thrilled','Hyper-alert','Impulsive'],
+   triggers:'<strong>↑ Spiked by:</strong> Danger, public speaking, excitement, cold exposure, conflict<br><strong>↓ Calmed by:</strong> Safety, mindful breathing, relaxation, time',delay:0.25,
+   role:'Emergency energy · Hyper-alertness · Survival'},
+  {key:'melatonin',name:'Melatonin',icon:'🌙',color:'#5a6fb5',badge:'Sleep',baseline:40,
+   moods:['Sleepy','Peaceful','Winding down','Dreamy'],
+   triggers:'<strong>↑ Rises with:</strong> Darkness, cool rooms, no screens, consistent sleep schedule<br><strong>↓ Suppressed by:</strong> Blue light, bright rooms, stress, caffeine, irregular sleep',delay:0.3,
+   role:'Sleep regulation · Circadian rhythm · Rest'}
+];
+
+const MOODS=[
+  {name:'Ecstatic',emoji:'🤩',color:'#f5c842',desc:'Peak happiness, overwhelming joy.',hormones:{serotonin:95,dopamine:98,cortisol:15,oxytocin:80,endorphin:90},trigger:'Achievement, celebration, falling in love'},
+  {name:'Joyful',emoji:'😄',color:'#f4a261',desc:'Warm, bright positivity with energised mood.',hormones:{serotonin:88,dopamine:85,cortisol:18,oxytocin:75,endorphin:80},trigger:'Good news, reunion with loved ones'},
+  {name:'Content',emoji:'😊',color:'#52b788',desc:'Peaceful satisfaction — things feel right.',hormones:{serotonin:82,dopamine:65,cortisol:20,oxytocin:70,endorphin:68},trigger:'Balance, quiet moments, gratitude'},
+  {name:'Calm',emoji:'😌',color:'#74b9d4',desc:'Relaxed, grounded and at peace.',hormones:{serotonin:75,dopamine:55,cortisol:18,oxytocin:65,endorphin:60},trigger:'Nature, meditation, gentle music'},
+  {name:'Focused',emoji:'🎯',color:'#6c8ebf',desc:'High clarity, driven concentration, flow state.',hormones:{serotonin:70,dopamine:80,cortisol:35,oxytocin:40,endorphin:55},trigger:'Deep work, interesting challenge'},
+  {name:'Neutral',emoji:'😐',color:'#9a948a',desc:'Neither positive nor negative — baseline state.',hormones:{serotonin:55,dopamine:50,cortisol:30,oxytocin:50,endorphin:50},trigger:'Ordinary moments, routine'},
+  {name:'Melancholy',emoji:'😔',color:'#7a86a8',desc:'Quiet sadness, wistfulness, low but stable.',hormones:{serotonin:35,dopamine:30,cortisol:45,oxytocin:40,endorphin:35},trigger:'Nostalgia, loss, grey days'},
+  {name:'Anxious',emoji:'😰',color:'#b5a44e',desc:'Worried, tense, expecting the worst.',hormones:{serotonin:30,dopamine:40,cortisol:75,oxytocin:30,endorphin:25},trigger:'Uncertainty, deadlines, social situations'},
+  {name:'Angry',emoji:'😤',color:'#c94f4f',desc:'Intense agitation, feeling wronged, high arousal.',hormones:{serotonin:25,dopamine:35,cortisol:85,oxytocin:15,endorphin:30},trigger:'Injustice, frustration, threat'},
+  {name:'Exhausted',emoji:'😩',color:'#8a7a9a',desc:'Depleted physically and emotionally.',hormones:{serotonin:28,dopamine:22,cortisol:60,oxytocin:25,endorphin:18},trigger:'Burnout, sleep deprivation, illness'},
+  {name:'Stressed',emoji:'😟',color:'#b56a3a',desc:'Overwhelmed, feeling unable to cope.',hormones:{serotonin:30,dopamine:35,cortisol:88,oxytocin:20,endorphin:20},trigger:'Overload, conflict, financial pressure'},
+  {name:'Lonely',emoji:'🥺',color:'#7aabcf',desc:'Social disconnection, longing for belonging.',hormones:{serotonin:25,dopamine:20,cortisol:65,oxytocin:10,endorphin:22},trigger:'Isolation, rejection, feeling misunderstood'}
+];
+
+const HC=['serotonin','dopamine','cortisol','oxytocin','endorphin'];
+const HC_COL={serotonin:'#f4a261',dopamine:'#c94f6d',cortisol:'#457b9d',oxytocin:'#3aab8c',endorphin:'#e9c46a'};
+const HC_SH={serotonin:'Sero',dopamine:'Dopa',cortisol:'Cort',oxytocin:'Oxyt',endorphin:'Endo'};
+
+let refInitialized=false;
+function initRef(){
+  if(refInitialized) return;
+  refInitialized=true;
+
+  /* Hormone cards */
+  const hg=document.getElementById('hor-grid');
+  HORMONES.forEach((h,i)=>{
+    const c=document.createElement('div');
+    c.className='hor-card'; c.setAttribute('data-h',h.key); c.style.animationDelay=(i*0.07)+'s';
+    c.innerHTML=`
+      <div class="hc2-top"><span class="hc2-icon">${h.icon}</span><span class="hc2-badge" style="color:${h.color}">${h.badge}</span></div>
+      <div class="hc2-name">${h.name}</div>
+      <div class="hc2-role">${h.role}</div>
+      <div class="hc2-lw">
+        <div class="hc2-ll"><span>Healthy baseline</span><strong>${h.baseline}%</strong></div>
+        <div class="hc2-bg"><div class="hc2-fill" data-w="${h.baseline}" style="background:${h.color};--delay:${h.delay}s"></div></div>
+      </div>
+      <div class="hc2-tags">
+        <span style="font-size:10px;color:var(--lt-ink3);letter-spacing:0.08em;text-transform:uppercase;font-weight:600;display:block;width:100%;margin-bottom:3px">When high:</span>
+        ${h.moods.map(m=>`<span class="hc2-tag" style="border-color:${h.color}55">${m}</span>`).join('')}
+      </div>
+      <div class="hc2-trg">${h.triggers}</div>`;
+    hg.appendChild(c);
+  });
+
+  /* Spectrum */
+  const st=document.getElementById('spec-track'), sl=document.getElementById('spec-lbls');
+  MOODS.forEach(m=>{
+    const seg=document.createElement('div'); seg.className='spec-seg';
+    seg.style.background=m.color+'cc'; seg.title=m.name; seg.textContent=m.emoji;
+    st.appendChild(seg);
+    const lbl=document.createElement('div'); lbl.className='spec-lbl'; lbl.textContent=m.name;
+    sl.appendChild(lbl);
+  });
+
+  /* Mood table */
+  const tb=document.getElementById('mood-tbody');
+  MOODS.forEach((m,i)=>{
+    const tr=document.createElement('tr'); tr.style.animationDelay=(i*0.04)+'s';
+    const mini=HC.map(k=>`
+      <div class="mini-h">
+        <span class="mini-name" style="color:${HC_COL[k]}">${HC_SH[k]}</span>
+        <div class="mini-bg"><div class="mini-bar" data-w="${m.hormones[k]}" style="background:${HC_COL[k]};--delay:${0.1+i*0.03}s"></div></div>
+        <span class="mini-val">${m.hormones[k]}%</span>
+      </div>`).join('');
+    tr.innerHTML=`
+      <td><span class="mood-chip" style="color:${m.color}">${m.emoji} ${m.name}</span></td>
+      <td class="mood-desc">${m.desc}</td>
+      <td><div class="mini-row">${mini}</div></td>
+      <td style="font-size:12px;color:var(--lt-ink3);max-width:160px;line-height:1.5">${m.trigger}</td>`;
+    tb.appendChild(tr);
+  });
+
+  /* Animate bars with IntersectionObserver */
+  const obs=new IntersectionObserver((entries,o)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.getAttribute('data-w')+'%');
+        o.unobserve(e.target);
+      }
+    });
+  },{threshold:0.1});
+  document.querySelectorAll('.hor-card,.mood-tbl tbody tr').forEach(el=>obs.observe(el));
+
+  setTimeout(()=>{
+    document.querySelectorAll('.hor-card').forEach(c=>c.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.getAttribute('data-w')+'%'));
+  },400);
+}
+
+/* Init quiz */
+renderQ(0);
+</script>
+
+</body>
+</html>
